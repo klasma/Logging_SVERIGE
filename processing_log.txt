@@ -1,44 +1,50 @@
-2026-12-12 00:00:07 Started replace_files.
-2026-12-12 00:00:07 Clearing repo C:\git\Logging_SVERIGE.
-2026-12-12 00:08:37 Downloading notifications.
-2026-12-12 00:08:44 Downloading samråd.
-2026-12-12 00:08:49 Downloading observations.
-2026-12-12 00:08:49 Updating 6822 taxa from 2026-11-11 (=2026-12-11 - 30 days) to 2026-12-12.
-2026-12-12 00:08:49 2026-12-12
-2026-12-12 00:08:55   upserted 9 observations
-2026-12-12 00:09:01 2026-12-11
-2026-12-12 00:09:09   upserted 1725 observations
-2026-12-12 00:09:15 2026-11-18 .. 2026-12-10 (23 days)
-2026-12-12 00:09:16 Query exceeds limit of 50000 observations.
-2026-12-12 00:09:17 Splitting date range 2026-11-18 .. 2026-12-11 at 2026-11-29
-2026-12-12 00:10:15 Query exceeds limit of 50000 observations.
-2026-12-12 00:10:15 Splitting date range 2026-11-29 .. 2026-12-11 at 2026-12-05
-2026-12-12 00:10:48 Query exceeds limit of 50000 observations.
-2026-12-12 00:10:48 Splitting date range 2026-12-05 .. 2026-12-11 at 2026-12-08
-2026-12-12 00:11:57   upserted 131703 observations
-2026-12-12 00:12:03   removed 8 observations deleted from Artportalen
-2026-12-12 00:12:03 2026-11-11 .. 2026-11-17 (7 days)
-2026-12-12 00:12:03 { "statusCode": 429, "message": "Rate limit is exceeded. Try again in 113 seconds." }
-2026-12-12 00:14:39   upserted 37225 observations
-2026-12-12 00:14:45 Processing.
-2026-12-12 00:14:45 Loading species.
-2026-12-12 00:14:50 Loading notifications from zip.
-2026-12-12 00:24:09 Loading samråd from zip.
-2026-12-12 00:25:03 Loading observations.
-2026-12-12 00:29:33 Adding observations to notifications.
-2026-12-12 01:08:50 Freeing memory.
-2026-12-12 01:09:05 Loading observation Excel dictionaries.
-2026-12-12 01:10:16 Adding owners.
-2026-12-12 01:22:46 Processing logging notifications.
-2026-12-12 01:22:46 Generating observation maps.
-2026-12-12 03:59:20 Generating knärot maps.
-2026-12-12 04:04:34 Generating complaints.
-2026-12-12 04:11:20 Generating complaint letters.
-2026-12-12 04:15:02 Generating requests.
-2026-12-12 04:20:21 Generating request letters.
-2026-12-12 04:24:58 Saving notification information to Excel.
-2026-12-12 04:36:03 Saving list of notifications to json.
-2026-12-12 04:36:03 Copying species text document.
-2026-12-12 04:36:03 Saving observations to Excel.
-2026-12-12 04:38:20 Pushing repo C:\git\Logging_SVERIGE.
-2026-12-12 04:38:20 Pushing 313 repos.
+2026-12-13 00:00:08 Started replace_files.
+2026-12-13 00:00:08 Clearing repo C:\git\Logging_SVERIGE.
+2026-12-13 00:09:11 Downloading notifications.
+2026-12-13 00:09:18 Downloading samråd.
+2026-12-13 00:09:24 Downloading observations.
+2026-12-13 00:09:24 Updating 6822 taxa from 2026-11-12 (=2026-12-12 - 30 days) to 2026-12-13.
+2026-12-13 00:09:24 2026-12-13
+2026-12-13 00:09:31   upserted 6 observations
+2026-12-13 00:09:38 2026-12-12
+2026-12-13 00:09:47   upserted 2823 observations
+2026-12-13 00:09:53 2026-11-28 .. 2026-12-11 (14 days)
+2026-12-13 00:09:54 Query exceeds limit of 50000 observations.
+2026-12-13 00:09:54 Splitting date range 2026-11-28 .. 2026-12-12 at 2026-12-05
+2026-12-13 00:10:27 Query exceeds limit of 50000 observations.
+2026-12-13 00:10:27 Splitting date range 2026-12-05 .. 2026-12-12 at 2026-12-08
+2026-12-13 00:10:48 Query exceeds limit of 50000 observations.
+2026-12-13 00:10:48 Splitting date range 2026-12-08 .. 2026-12-12 at 2026-12-10
+2026-12-13 00:11:44   upserted 91745 observations
+2026-12-13 00:11:50   removed 66 observations deleted from Artportalen
+2026-12-13 00:11:50 2026-11-22 .. 2026-11-27 (6 days)
+2026-12-13 00:11:50 { "statusCode": 429, "message": "Rate limit is exceeded. Try again in 161 seconds." }
+2026-12-13 00:14:59   upserted 23927 observations
+2026-12-13 00:15:05   removed 7 observations deleted from Artportalen
+2026-12-13 00:15:05 2026-11-15 .. 2026-11-21 (7 days)
+2026-12-13 00:15:51   upserted 38468 observations
+2026-12-13 00:15:57   removed 8 observations deleted from Artportalen
+2026-12-13 00:15:57 2026-11-12 .. 2026-11-14 (3 days)
+2026-12-13 00:16:11   upserted 13576 observations
+2026-12-13 00:16:17 Processing.
+2026-12-13 00:16:17 Loading species.
+2026-12-13 00:16:22 Loading notifications from zip.
+2026-12-13 00:25:45 Loading samråd from zip.
+2026-12-13 00:26:32 Loading observations.
+2026-12-13 00:31:08 Adding observations to notifications.
+2026-12-13 01:10:08 Freeing memory.
+2026-12-13 01:10:23 Loading observation Excel dictionaries.
+2026-12-13 01:11:35 Adding owners.
+2026-12-13 01:24:04 Processing logging notifications.
+2026-12-13 01:24:04 Generating observation maps.
+2026-12-13 04:00:18 Generating knärot maps.
+2026-12-13 04:05:32 Generating complaints.
+2026-12-13 04:12:20 Generating complaint letters.
+2026-12-13 04:15:59 Generating requests.
+2026-12-13 04:21:16 Generating request letters.
+2026-12-13 04:25:54 Saving notification information to Excel.
+2026-12-13 04:36:54 Saving list of notifications to json.
+2026-12-13 04:36:54 Copying species text document.
+2026-12-13 04:36:54 Saving observations to Excel.
+2026-12-13 04:39:08 Pushing repo C:\git\Logging_SVERIGE.
+2026-12-13 04:39:08 Pushing 313 repos.
