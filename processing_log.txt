@@ -1,57 +1,58 @@
-2026-12-21 00:00:07 Started job.
-2026-12-21 00:00:07 Clearing repo C:\git\Logging_SVERIGE.
-2026-12-21 00:13:28 Downloading avverkningsanmälningar.
-2026-12-21 00:13:36 Loading avverkningsanmälningar from sksAvverkAnm_gpkg.zip.
-2026-12-21 00:23:02 Downloading samråd.
-2026-12-21 00:23:07 Loading samråd from sksSamrad_gpkg.zip.
-2026-12-21 00:23:31 Loaded 141288 notifications.
-2026-12-21 00:23:31 Loading species.
-2026-12-21 00:23:37 Downloading observations.
-2026-12-21 00:23:38 Updating 6822 taxa from 2026-11-20 (=2026-12-20 - 30 days) to 2026-12-21.
-2026-12-21 00:23:38 2026-12-21
-2026-12-21 00:23:42   upserted 1 observations
-2026-12-21 00:23:48 2026-12-20
-2026-12-21 00:23:57   upserted 2619 observations
-2026-12-21 00:24:03 2026-12-05 .. 2026-12-19 (15 days)
-2026-12-21 00:24:05 Query exceeds limit of 50000 observations.
-2026-12-21 00:24:05 Splitting date range 2026-12-05 .. 2026-12-20 at 2026-12-12
-2026-12-21 00:24:06 Query exceeds limit of 50000 observations.
-2026-12-21 00:24:06 Splitting date range 2026-12-05 .. 2026-12-12 at 2026-12-08
-2026-12-21 00:24:23 Query exceeds limit of 50000 observations.
-2026-12-21 00:24:23 Splitting date range 2026-12-08 .. 2026-12-12 at 2026-12-10
-2026-12-21 00:25:56   upserted 96267 observations
-2026-12-21 00:26:03   removed 11 observations deleted from Artportalen
-2026-12-21 00:26:03 2026-11-29 .. 2026-12-04 (6 days)
-2026-12-21 00:26:03 { "statusCode": 429, "message": "Rate limit is exceeded. Try again in 159 seconds." }
-2026-12-21 00:29:12   upserted 22897 observations
-2026-12-21 00:29:18   removed 1 observations deleted from Artportalen
-2026-12-21 00:29:18 2026-11-22 .. 2026-11-28 (7 days)
-2026-12-21 00:29:51   upserted 27481 observations
-2026-12-21 00:29:58   removed 2 observations deleted from Artportalen
-2026-12-21 00:29:58 2026-11-20 .. 2026-11-21 (2 days)
-2026-12-21 00:30:13   upserted 8083 observations
-2026-12-21 00:30:19 Loading observations.
-2026-12-21 00:35:27 Adding observations to notifications.
-2026-12-21 01:07:35 Loading observation Excel dictionaries.
-2026-12-21 01:08:47 Adding owners.
-2026-12-21 01:21:37 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
-2026-12-21 01:21:37 Making files for 20608 notifications.
-2026-12-21 03:11:13 Running task 2 of 11 (PlotBufferZonesSettings).
-2026-12-21 03:11:17 Making files for 2701 notifications.
-2026-12-21 03:16:14 Running task 3 of 11 (FscComplaintSettings).
-2026-12-21 03:16:14 Making files for 20684 notifications.
-2026-12-21 03:22:59 Running task 4 of 11 (FscComplaintLetterSettings).
-2026-12-21 03:23:00 Making files for 20684 notifications.
-2026-12-21 03:26:37 Running task 5 of 11 (OversightSettings).
-2026-12-21 03:26:37 Making files for 20684 notifications.
-2026-12-21 03:32:00 Running task 6 of 11 (OversightLetterSettings).
-2026-12-21 03:32:00 Making files for 20684 notifications.
-2026-12-21 03:35:36 Running task 7 of 11 (PrioritizedBirdsSettings).
-2026-12-21 03:35:37 Making files for 7184 notifications.
-2026-12-21 03:36:33 Running task 8 of 11 (SpeciesListSettings).
-2026-12-21 03:36:33 Making files for 20608 notifications.
-2026-12-21 03:38:38 Running task 9 of 11 (OverviewSettings).
-2026-12-21 03:53:16 Running task 10 of 11 (NotificationListSettings).
-2026-12-21 03:53:16 Running task 11 of 11 (SpeciesTextsSettings).
-2026-12-21 03:53:22 Pushing repo C:\git\Logging_SVERIGE.
-2026-12-21 03:53:23 Pushing 313 repos.
+2026-12-22 00:00:07 Started job.
+2026-12-22 00:00:07 Clearing repo C:\git\Logging_SVERIGE.
+2026-12-22 00:13:46 Downloading avverkningsanmälningar.
+2026-12-22 00:13:53 Loading avverkningsanmälningar from sksAvverkAnm_gpkg.zip.
+2026-12-22 00:23:15 Downloading samråd.
+2026-12-22 00:23:20 Loading samråd from sksSamrad_gpkg.zip.
+2026-12-22 00:23:44 Loaded 141360 notifications.
+2026-12-22 00:23:44 Loading species.
+2026-12-22 00:23:49 Downloading observations.
+2026-12-22 00:23:50 Updating 6822 taxa from 2026-11-21 (=2026-12-21 - 30 days) to 2026-12-22.
+2026-12-22 00:23:50 2026-12-22
+2026-12-22 00:23:56   upserted 998 observations
+2026-12-22 00:24:02 2026-12-21
+2026-12-22 00:24:18   upserted 15274 observations
+2026-12-22 00:24:24 2026-12-19 .. 2026-12-20 (2 days)
+2026-12-22 00:24:32   upserted 5954 observations
+2026-12-22 00:24:38   removed 2 observations deleted from Artportalen
+2026-12-22 00:24:38 2026-12-14 .. 2026-12-18 (5 days)
+2026-12-22 00:25:07   upserted 22349 observations
+2026-12-22 00:25:13   removed 5 observations deleted from Artportalen
+2026-12-22 00:25:13 2026-12-07 .. 2026-12-13 (7 days)
+2026-12-22 00:25:13 Query exceeds limit of 50000 observations.
+2026-12-22 00:25:13 Splitting date range 2026-12-07 .. 2026-12-14 at 2026-12-10
+2026-12-22 00:25:14 Query exceeds limit of 50000 observations.
+2026-12-22 00:25:14 Splitting date range 2026-12-07 .. 2026-12-10 at 2026-12-08
+2026-12-22 00:26:06 { "statusCode": 429, "message": "Rate limit is exceeded. Try again in 170 seconds." }
+2026-12-22 00:29:13   upserted 62631 observations
+2026-12-22 00:29:19 2026-12-02 .. 2026-12-06 (5 days)
+2026-12-22 00:29:47   upserted 20324 observations
+2026-12-22 00:29:53 2026-11-26 .. 2026-12-01 (6 days)
+2026-12-22 00:30:19   upserted 23255 observations
+2026-12-22 00:30:25 2026-11-21 .. 2026-11-25 (5 days)
+2026-12-22 00:30:54   upserted 17604 observations
+2026-12-22 00:31:00 Loading observations.
+2026-12-22 00:36:16 Adding observations to notifications.
+2026-12-22 01:08:13 Loading observation Excel dictionaries.
+2026-12-22 01:09:24 Adding owners.
+2026-12-22 01:22:17 Running task 1 of 11 (PlotObservationsWithNumbersSettings).
+2026-12-22 01:22:17 Making files for 20693 notifications.
+2026-12-22 03:12:37 Running task 2 of 11 (PlotBufferZonesSettings).
+2026-12-22 03:12:41 Making files for 2707 notifications.
+2026-12-22 03:18:17 Running task 3 of 11 (FscComplaintSettings).
+2026-12-22 03:18:17 Making files for 20769 notifications.
+2026-12-22 03:25:06 Running task 4 of 11 (FscComplaintLetterSettings).
+2026-12-22 03:25:07 Making files for 20769 notifications.
+2026-12-22 03:28:43 Running task 5 of 11 (OversightSettings).
+2026-12-22 03:28:44 Making files for 20769 notifications.
+2026-12-22 03:34:10 Running task 6 of 11 (OversightLetterSettings).
+2026-12-22 03:34:10 Making files for 20769 notifications.
+2026-12-22 03:37:48 Running task 7 of 11 (PrioritizedBirdsSettings).
+2026-12-22 03:37:48 Making files for 7189 notifications.
+2026-12-22 03:38:44 Running task 8 of 11 (SpeciesListSettings).
+2026-12-22 03:38:45 Making files for 20693 notifications.
+2026-12-22 03:40:51 Running task 9 of 11 (OverviewSettings).
+2026-12-22 03:55:18 Running task 10 of 11 (NotificationListSettings).
+2026-12-22 03:55:19 Running task 11 of 11 (SpeciesTextsSettings).
+2026-12-22 03:55:25 Pushing repo C:\git\Logging_SVERIGE.
+2026-12-22 03:55:26 Pushing 313 repos.
